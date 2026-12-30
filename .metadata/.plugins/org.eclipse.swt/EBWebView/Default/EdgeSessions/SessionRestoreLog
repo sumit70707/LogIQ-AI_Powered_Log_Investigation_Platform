@@ -1,0 +1,15 @@
+{"logTime": "0624/111704", "session": "START"}
+{"logTime": "0624/114255", "session": "START"}
+{"logTime": "0624/114255", "session": "END"}
+{"logTime": "1222/122234", "session": "START"}
+{"logTime": "1222/122234", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1222/122530", "session": "END"}
+{"logTime": "1222/123334", "session": "START"}
+{"logTime": "1222/123334", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1222/123433", "session": "END"}
+{"logTime": "1222/123433", "session": "START"}
+{"logTime": "1222/123433", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1222/123548", "session": "END"}
+{"logTime": "1222/124347", "session": "START"}
+{"logTime": "1222/124347", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1222/125332", "session": "END"}
